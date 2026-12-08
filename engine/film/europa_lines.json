@@ -1,0 +1,181 @@
+{
+  "episode": "TAUVERSE — Europa (Bulan Jupiter)",
+  "style": "RicksClips 3D Shorts",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 55,
+  "narration": "Ada bulan Jupiter yang mungkin punya lautan — dan belum ada yang melihatnya. Namanya Europa. Empat bulan besar Jupiter: Io, Europa, Ganymede, Callisto. Data Galileo: di bawah es Europa mungkin ada samudra asin. Io paling vulkanik di Tata Surya. Ganymede terbesar, punya medan magnet sendiri. Callisto mungkin juga punya samudra — masih dugaan. Tapi Europa yang bikin NASA penasaran: Europa Clipper menilai kelayakhunian, bukan mencari kehidupan. Seperti berdiri di atas danau beku — dengar air di bawah, belum ada yang menyelam. Jadi kalau ada yang bilang 'kehidupan ditemukan di Europa' — belum. Itu baru dugaan samudra. Request @PAK_KORO_sensei12: 'Apa ada makhluk hidup di sana?' Jawaban: belum tahu. Kamu Tim Europa atau Tim Ganymede?",
+  "lines": [
+    {
+      "i": 0,
+      "shot": 1,
+      "start": 0.0,
+      "end": 2.0,
+      "lighting": "space",
+      "action": "Close-up stickman deadpan, Jupiter besar di belakang",
+      "text": "Ada bulan Jupiter yang mungkin punya lautan",
+      "caption": "Ada bulan Jupiter yang mungkin punya lautan"
+    },
+    {
+      "i": 1,
+      "shot": 2,
+      "start": 2.0,
+      "end": 3.5,
+      "lighting": "space",
+      "action": "Empat bulan mengorbit Jupiter, Europa di-highlight",
+      "text": "— dan belum ada yang melihatnya. Namanya Europa.",
+      "caption": "— dan belum ada yang melihatnya."
+    },
+    {
+      "i": 2,
+      "shot": 3,
+      "start": 3.5,
+      "end": 6.0,
+      "lighting": "interior",
+      "action": "Stickman di mission control, menunjuk papan 4 lingkaran",
+      "text": "Empat bulan besar Jupiter: Io, Europa, Ganymede, Callisto.",
+      "caption": "Io · Europa · Ganymede · Callisto"
+    },
+    {
+      "i": 3,
+      "shot": 4,
+      "start": 6.0,
+      "end": 9.0,
+      "lighting": "space",
+      "action": "Diagram Europa: bola es, garis putus-putus laut di bawah, tanda tanya",
+      "text": "Data Galileo: di bawah es Europa mungkin ada samudra asin.",
+      "caption": "Data Galileo: mungkin ada samudra asin"
+    },
+    {
+      "i": 4,
+      "shot": 5,
+      "start": 9.0,
+      "end": 12.0,
+      "lighting": "interior",
+      "action": "Stickman mengangkat bahu deadpan",
+      "text": "",
+      "caption": "Mungkin."
+    },
+    {
+      "i": 5,
+      "shot": 6,
+      "start": 12.0,
+      "end": 15.0,
+      "lighting": "space",
+      "action": "Io, gunung vulkanik menyembur, stickman menghindar",
+      "text": "Io paling vulkanik di Tata Surya.",
+      "caption": "Io: paling vulkanik di Tata Surya"
+    },
+    {
+      "i": 6,
+      "shot": 7,
+      "start": 15.0,
+      "end": 18.0,
+      "lighting": "space",
+      "action": "Ganymede besar, garis medan magnet",
+      "text": "Ganymede terbesar, punya medan magnet sendiri.",
+      "caption": "Ganymede: terbesar, punya medan magnet"
+    },
+    {
+      "i": 7,
+      "shot": 8,
+      "start": 18.0,
+      "end": 21.0,
+      "lighting": "space",
+      "action": "Callisto gelap, stickman menyipitkan mata",
+      "text": "Callisto mungkin juga punya samudra — masih dugaan.",
+      "caption": "Callisto: mungkin juga punya samudra — dugaan"
+    },
+    {
+      "i": 8,
+      "shot": 9,
+      "start": 21.0,
+      "end": 25.0,
+      "lighting": "space",
+      "action": "Zoom ke Europa, stickman menunjuk",
+      "text": "Tapi Europa yang bikin NASA penasaran:",
+      "caption": "Tapi Europa yang bikin NASA penasaran"
+    },
+    {
+      "i": 9,
+      "shot": 10,
+      "start": 25.0,
+      "end": 29.0,
+      "lighting": "space",
+      "action": "Wahana sederhana (kotak + panel surya) melintas",
+      "text": "Europa Clipper menilai kelayakhunian,",
+      "caption": "Europa Clipper: menilai kelayakhunian"
+    },
+    {
+      "i": 10,
+      "shot": 11,
+      "start": 29.0,
+      "end": 33.0,
+      "lighting": "interior",
+      "action": "Stickman menggeleng, tangan membentuk X",
+      "text": "bukan mencari kehidupan.",
+      "caption": "Bukan mencari kehidupan"
+    },
+    {
+      "i": 11,
+      "shot": 12,
+      "start": 33.0,
+      "end": 37.0,
+      "lighting": "space",
+      "action": "Stickman di atas danau beku, tangan di telinga",
+      "text": "Seperti berdiri di atas danau beku — dengar air di bawah,",
+      "caption": "Seperti danau beku — dengar air, belum menyelam"
+    },
+    {
+      "i": 12,
+      "shot": 13,
+      "start": 37.0,
+      "end": 40.0,
+      "lighting": "space",
+      "action": "Stickman menunjuk ke bawah es, tanda tanya",
+      "text": "belum ada yang menyelam.",
+      "caption": "Belum ada yang menyelam"
+    },
+    {
+      "i": 13,
+      "shot": 14,
+      "start": 40.0,
+      "end": 44.0,
+      "lighting": "interior",
+      "action": "Headline palsu 'KEHIDUPAN DITEMUKAN DI EUROPA!' dicoret spidol",
+      "text": "Jadi kalau ada yang bilang 'kehidupan ditemukan di Europa' — belum.",
+      "caption": "Belum."
+    },
+    {
+      "i": 14,
+      "shot": 15,
+      "start": 44.0,
+      "end": 48.0,
+      "lighting": "interior",
+      "action": "Stickman deadpan, tangan di pinggang",
+      "text": "Itu baru dugaan samudra.",
+      "caption": "Baru dugaan samudra"
+    },
+    {
+      "i": 15,
+      "shot": 16,
+      "start": 48.0,
+      "end": 52.0,
+      "lighting": "interior",
+      "action": "Layar komentar request",
+      "text": "Request @PAK_KORO_sensei12: 'Apa ada makhluk hidup di sana?' Jawaban: belum tahu.",
+      "caption": "Request: @PAK_KORO_sensei12"
+    },
+    {
+      "i": 16,
+      "shot": 17,
+      "start": 52.0,
+      "end": 55.0,
+      "lighting": "space",
+      "action": "Split screen Europa vs Ganymede, stickman di tengah",
+      "text": "Kamu Tim Europa atau Tim Ganymede?",
+      "caption": "Tim Europa atau Tim Ganymede?"
+    }
+  ]
+}
